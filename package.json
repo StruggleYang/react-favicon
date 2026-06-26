@@ -1,0 +1,61 @@
+{
+  "name": "@favicon-run/react",
+  "version": "0.1.1",
+  "description": "A tiny React component to render any website's favicon via the favicon.run CDN proxy.",
+  "type": "module",
+  "license": "MIT",
+  "author": "favicon.run",
+  "homepage": "https://favicon.run",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/StruggleYang/react-favicon.git"
+  },
+  "bugs": {
+    "url": "https://github.com/StruggleYang/react-favicon/issues"
+  },
+  "keywords": [
+    "favicon",
+    "favicons",
+    "react",
+    "component",
+    "icon",
+    "brand",
+    "logo",
+    "embed",
+    "favicon-run"
+  ],
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=16.8.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}
